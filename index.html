@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>E-commerce Product Page</title>
+</head>
+<body>
+
+<h3>Products</h3>
+
+<select id="filter">
+  <option value="all">All</option>
+
+  <option value="price-asc">Price: Low to High</option>
+  <option value="price-desc">Price: High to Low</option>
+
+  <option value="name-asc">Name: A to Z</option>
+  <option value="name-desc">Name: Z to A</option>
+
+  <option value="rating-desc">Rating: High to Low</option>
+
+  <option value="cat-electronics">Category: Electronics</option>
+  <option value="cat-clothing">Category: Clothing</option>
+  <option value="cat-books">Category: Books</option>
+</select>
+
+<br><br>
+
+<table border="1" cellpadding="8">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Rating</th>
+      <th>Category</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<script src="ecom.js"></script>
+</body>
+</html>
